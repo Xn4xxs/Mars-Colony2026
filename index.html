@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Colony 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Меню для переходу між блоками -->
+    <nav class="menu">
+        <button class="menu-link" onclick="goTo('.mission-section')">Місія</button>
+        <button class="menu-link" onclick="goTo('.base-section')">База</button>
+        <button class="menu-link" onclick="goTo('.team-section')">Команда</button>
+        <button class="menu-link" onclick="goTo('.facts-section')">Факти</button>
+        <button class="menu-link" onclick="goTo('.game-section')">Гра</button>
+    </nav>
+
+    <!-- Головний блок сайту -->
+    <header class="hero mission-section">
+        <div class="hero-text">
+            <p class="label">Mission - Mars</p>
+            <h1 class="main-title">Колонія людей на Марсі</h1>
+            <p class="hero-description">
+                Після катастрофи на Землі частина людства вирушила на Марс.
+                Їхнє завдання - побудувати безпечну базу, навчитися виживати
+                та створити новий дім на Червоній планеті.
+            </p>
+        </div>
+    </header>
+
+    <main class="content">
+        <!-- Опис місії -->
+        <section class="site-section light-section mission-info">
+            <h2 class="section-title">Мета місії</h2>
+            <p class="section-text">
+                Головна мета місії - зберегти життя людей і довести, що на Марсі
+                можна створити справжню колонію. Команда досліджує планету,
+                будує житлові модулі, вирощує рослини та шукає ресурси для майбутнього.
+            </p>
+        </section>
+
+        <!-- Інформація про базу -->
+        <section class="site-section base-section">
+            <h2 class="section-title">Марсіанська база</h2>
+            <div class="info-block">
+                <img class="info-image" src="images/background.png" alt="Марсіанська база">
+                <div class="info-text">
+                    <h3 class="section-subtitle">Як живе колонія?</h3>
+                    <p class="section-text">
+                        База має куполи з киснем, теплиці, лабораторії, сонячні панелі
+                        та станцію зв'язку. Усі приміщення з'єднані переходами, щоб люди
+                        могли безпечно пересуватися навіть під час пилових бур.
+                    </p>
+                    <p class="section-text">
+                        Кожен день колоністи перевіряють обладнання, економлять воду,
+                        вирощують їжу і передають дані на Землю.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Команда колонії -->
+        <section class="site-section light-section team-section">
+            <h2 class="section-title">Команда місії</h2>
+            <div class="crew">
+                <div class="person">
+                    <img class="person-image" src="images/peoples (1).png" alt="Капітан місії">
+                    <div class="talk-card">
+                        <h3 class="section-subtitle">Капітан Назар</h3>
+                        <p class="talk-text">
+                            "Я керую місією, складаю план дня і стежу, щоб команда
+                            працювала безпечно. Якщо стається аварія, я приймаю рішення."
+                        </p>
+                    </div>
+                </div>
+                <div class="person">
+                    <img class="person-image" src="images/peoples (2).png" alt="Інженер місії">
+                    <div class="talk-card">
+                        <h3 class="section-subtitle">Інженер Марко</h3>
+                        <p class="talk-text">
+                            "Я перевіряю сонячні панелі, генератори, шлюзи та роботи.
+                            Без техніки база не зможе отримувати енергію і кисень."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Технології для виживання -->
+        <section class="site-section technology-section">
+            <h2 class="section-title">Технології виживання</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3 class="card-title">Енергія</h3>
+                    <p class="section-text">Сонячні панелі заряджають акумулятори для житлових модулів.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Вода</h3>
+                    <p class="section-text">Система очищення використовує воду повторно, бо запаси обмежені.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Їжа</h3>
+                    <p class="section-text">У теплицях ростуть овочі, зелень і рослини для кисню.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Міні гра з каменями -->
+        <section class="site-section game-section">
+            <h2 class="section-title">Міні гра: допоможи Марії</h2>
+            <div class="game-info">
+                <img class="maria-image" src="images/maria.png" alt="Марія просить допомогти">
+                <div class="talk-card">
+                    <h3 class="section-subtitle">Марія, геолог колонії</h3>
+                    <p class="game-message">
+                        "Привіт! Допоможи мені позбирати камені на карті. З них ми зможемо
+                        отримати матеріал для виробки заліза."
+                    </p>
+                    <p class="section-text">Залишилось каменів: <span class="rock-count">6</span></p>
+                </div>
+            </div>
+            <div class="game-map">
+                <button class="rock rock-one" onclick="takeRock(this)"><img class="rock-image" src="images/rock.png" alt="Камінь"></button>
+                <button class="rock rock-two" onclick="takeRock(this)"><img class="rock-image" src="images/rock.png" alt="Камінь"></button>
+                <button class="rock rock-three" onclick="takeRock(this)"><img class="rock-image" src="images/rock.png" alt="Камінь"></button>
+                <button class="rock rock-four" onclick="takeRock(this)"><img class="rock-image" src="images/rock.png" alt="Камінь"></button>
+                <button class="rock rock-five" onclick="takeRock(this)"><img class="rock-image" src="images/rock.png" alt="Камінь"></button>
+                <button class="rock rock-six" onclick="takeRock(this)"><img class="rock-image" src="images/rock.png" alt="Камінь"></button>
+            </div>
+        </section>
+
+        <!-- Короткі факти -->
+        <section class="site-section light-section facts-section">
+            <h2 class="section-title">Факти про колонію</h2>
+            <div class="facts">
+                <div class="fact">
+                    <span class="fact-number">24</span>
+                    <p class="section-text">людини живуть у першій колонії</p>
+                </div>
+                <div class="fact">
+                    <span class="fact-number">6</span>
+                    <p class="section-text">місяців триває один запас їжі</p>
+                </div>
+                <div class="fact">
+                    <span class="fact-number">3</span>
+                    <p class="section-text">роботи допомагають ремонтувати базу</p>
+                </div>
+                <div class="fact">
+                    <span class="fact-number">100%</span>
+                    <p class="section-text">команди залежить від взаємодопомоги</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer-text">Сайт створив Лазар Павло для конкурсу LogiRace 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
